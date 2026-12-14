@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -15,13 +16,14 @@ Hubski
 Instapaper
 Linktree
 Memrise
+Minecraft
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
@@ -30,7 +32,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wordnik
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
