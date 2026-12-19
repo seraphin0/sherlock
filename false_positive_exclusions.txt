@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -15,6 +15,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
 ObservableHQ
@@ -44,3 +45,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
