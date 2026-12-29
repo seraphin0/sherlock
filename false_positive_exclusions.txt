@@ -4,14 +4,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerOne
 Hashnode
 Hubski
 Instapaper
@@ -45,4 +46,3 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
-xHamster
