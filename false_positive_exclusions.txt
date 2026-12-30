@@ -4,21 +4,25 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
+Blogger
+BoardGameGeek
 Championat
 Chatujme.cz
 Codecademy
 Codolio
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitHub
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -31,7 +35,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,4 +48,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
